@@ -1,0 +1,13 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-white font-sans text-ink text-[17px] leading-7 tabular-nums}
+h1,h2,h3{@apply font-serif text-navy}
+h1{@apply text-4xl leading-[42px] lg:text-[56px] lg:leading-[62px]}
+h2{@apply text-[28px] leading-9 lg:text-4xl mb-6}
+h3{@apply text-xl mb-2}
+:focus-visible{outline:3px solid #9A7B3F;outline-offset:2px}
+.wrap{@apply mx-auto max-w-[1200px] px-5}
+.sec{@apply wrap py-16 lg:py-28}
+.btn{@apply inline-flex min-h-12 items-center justify-center rounded-sm border border-navy bg-navy px-5 font-semibold text-white}
+.btn2{@apply bg-white text-navy}
+.card{@apply rounded-sm border border-line p-6}
+.field{@apply mt-1 block min-h-12 w-full rounded-sm border border-line px-3}
